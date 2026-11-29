@@ -19,3 +19,9 @@ No decision text below is changed from the draft; the only edits are this header
 - Power (assumptions, to be replaced by the actual group sizes and SD before the run): n about 4,750, SD about 100 bp/day, group split about 75/25 gives detectable difference 2.8 x 100 x sqrt(1/3,560 + 1/1,190) = 9.3 bp/day; at an 85/15 split it is about 10.7 bp/day. A real difference of a few bp/day would not be detectable. Expect a likely null.
 - Overlap declaration: shares the SPX series with D1b and D3 (different rule, different timing); VIX data was used by the closed VIX-panic family idea only as a proposal, no return was computed. Prior 3-5%. N +1.
 
+
+## PRE-RUN RECORD (29 Nov 2026, before any return of the rule was computed; counts, coverage and the unconditional SD only)
+Data clarification (no outcome seen): VIX3M source = FRED VXVCLS (the file the spec's "Dec 2007" start refers to). The Cboe VIX3M file (from Sep 2009) is used only as a cross-check: on 4,324 common dates the two files agree exactly (max difference 0.00).
+Coverage: window 2007-12-04 to 2026-11-20, 4,771 usable day-t returns, 0 S&P 500 days missing VIX or VXVCLS. Contango days 4,288 (89.9%), backwardation 483 (10.1%). Equal-count thirds by day t: 2007-12-05..2014-03-31, 2014-04-01..2020-07-23, 2020-07-24..2026-11-20 (1,590 / 1,590 / 1,591).
+Power with the ACTUAL numbers: unconditional SD 124.9 bp/day; detectable difference at t 2.8 = 16.8 bp/day (19.9 bp/day with the Newey-West inflation 1.4). This is about twice the 9.3 bp assumed in the draft because the backwardation group is only 483 days. A real difference of a few bp/day cannot be detected: only a large effect (roughly 17-20 bp/day or more) could pass. Thresholds unchanged. Run once, as registered.
+Reading of criterion (b), frozen before the run: each day's return is reduced by 1 bp when the in/out state differs from the previous day's state; the difference in means is taken on those adjusted returns.
