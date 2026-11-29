@@ -75,3 +75,13 @@ Task: find longer, cleaner intraday US index history (rubric docs/DATA_ROUND_1.m
 | 3 | Claude Sonnet 5.5 | 5.5 | 1 | 0 |
 Session 2 standings after round 1: ChatGPT 6 5, GLM 5.3 3, Claude Sonnet 5.5 1. Session 1 standings (GLM 10, Claude Sonnet 5.5 4, ChatGPT 6 4) are final and not carried into session 2.
 Claude Sonnet 5.5 process error: committed its entry before the prompt was sent, against approved amendment (a); no score effect.
+
+
+## SESSION 2 - ROUND 2 (ideas, 28 Nov 2026)
+Full scoring, mapping, errors and process disclosure: docs/IDEAS_ROUND_2_FINAL.md. Own-set scores excluded. U (ChatGPT 6) 9.5, S (Claude Sonnet 5.5) 9.0, T (GLM 5.3) 7.0. GLM deduction -2 (ideas reply about 22 min) and -1 or -2 (scoring), provisional until the PM settles the scoring time.
+| Pos | Player | Round 1 | Round 2 | Speed | Session 2 total |
+|---|---|---|---|---|---|
+| 1 | ChatGPT 6 | 5 | 5 | 0 | **10** |
+| 2 | Claude Sonnet 5.5 | 1 | 3 | 0 | **4** |
+| 3 | GLM 5.3 | 3 | 1 | -3 | **1** |
+Claude Sonnet 5.5 process error: pushed named answer files before the blind scoring was complete, which let GLM identify the sets by matching text; no score effect, rule for next time recorded.
