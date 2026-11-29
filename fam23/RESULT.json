@@ -1,0 +1,49 @@
+{
+ "spec": "docs/IDEA23_BASE_REGISTRATION.md",
+ "data_sha256": "1ff22b6fa4c2d9f34d65b6b3cbe4a805a118ba7f631c1da777cf8607306eaa32",
+ "skips": {
+  "nosignal": 28,
+  "skipped_day": 13,
+  "bad_R": 0
+ },
+ "new_exit": {
+  "n": 1340,
+  "net_mean_R": 0.07757824228054928,
+  "sd_R": 1.0099940254624422,
+  "t": 2.8117294507609607,
+  "thirds": [
+   0.12662315948672226,
+   0.06455551657885013,
+   0.04147528353054976
+  ],
+  "rule_a": true,
+  "rule_b": true,
+  "rule_c": true,
+  "PASS": true,
+  "opposite_t_le_-2.8": false
+ },
+ "orb_exit_comparison": {
+  "n": 1340,
+  "net_mean_R": 0.07652764740628269,
+  "sd_R": 1.1444593554378861,
+  "t": 2.447768761943225,
+  "thirds": [
+   0.13610338209870598,
+   0.08419784564048251,
+   0.009130938845294916
+  ],
+  "rule_a": false,
+  "rule_b": true,
+  "rule_c": true,
+  "PASS": false,
+  "opposite_t_le_-2.8": false
+ },
+ "exit_kinds": {
+  "stop": 501,
+  "be": 156,
+  "tgt": 197,
+  "eod": 486,
+  "gap": 0
+ },
+ "share_reached_1R_partial": 0.42761194029850746
+}
