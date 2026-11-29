@@ -1,4 +1,5 @@
 # Family E: frozen specification DRAFT v0.1 (29 Nov 2026). NOT REGISTERED, NOT RUN. N is unchanged at 941,557.
+> UPDATE 29 Nov 2026: E1 is now registered in docs/FAMILY_E1_REGISTRATION.md (N 941,558). E2 below remains an unregistered draft.
 Origin: the two top-scoring new ideas from Session 2 Round 2, both proposed by ChatGPT 6 (peer averages 8.5 and 8.0; see docs/IDEAS_ROUND_2_FINAL.md). Written by Claude Sonnet 5.5 before any return is computed on either rule. Registration costs +1 N per spec and needs the PM's "register" for each. Registrations freeze 5 Dec 2026; runs end by 12 Dec; write-up 19 Dec. Demo and research only, nothing here involves real money.
 Honest expectation: priors 3-5% each. Even a pass at t >= 2.8 sits below the luck bar (sqrt(2 ln 941,559) + 0.5 = 5.75), so a pass would be recorded as "passed its frozen rule, not established" (the D1b outcome), a forward-log candidate and not a tradable rule. The value is a documented result for the 19 Dec table.
 
