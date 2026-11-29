@@ -44,3 +44,4 @@ Test 5 (flip logging) skipped unless asked; optional idea 1 (N+1) and a Fed-anno
 
 [UPDATE 23 Nov: F1 forward log added (forward_fomc.py, docs/FORWARD_F1.md); no orders; first event 9 Dec 2026]
 [UPDATE 29 Nov: E1 (VIX term-structure) registered, N 941,558, not run, waits for the VIX3M file. See docs/FAMILY_E1_REGISTRATION.md]
+[UPDATE 29 Nov: E1 run once, FAIL (diff -1.32 bp/day, t -0.13), closed; N 941,558. See docs/FAMILY_E1_REGISTRATION.md]
