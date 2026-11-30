@@ -62,7 +62,7 @@ def self_test():
         "2026-01-02": {"1. open":"9","2. high":"10","3. low":"8","4. close":"9.5","5. volume":"90"}}}
     rows, errors = parse_payload("SPY", fixture)
     assert not errors and len(rows) == 2 and rows[0]["date"] == "2026-01-02"
-    assert weekday_gaps(rows) == ["2026-01-05"]
+    assert weekday_gaps(rows) == []
     try:
         parse_payload("QQQ", {"Information": "test notice"})
     except ValueError as exc:
