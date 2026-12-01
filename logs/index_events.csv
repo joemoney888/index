@@ -505,3 +505,4 @@ timestamp_utc,market,event,details
 2026-12-01T16:36:30Z,SPX500,order_placed,"{""key"": ""SPX500|2026-12-01T16:30"", ""side"": -1, ""entry"": 7395.7, ""stop"": 7416.4, ""target"": 7369.3, ""units"": -0.3, ""risk_gbp"": 4.8896, ""atr"": 6.957638888889, ""filled"": true, ""trade_id"": ""1339"", ""price"": 7395.5}"
 2026-12-01T16:36:31Z,US30,order_placed,"{""key"": ""US30|2026-12-01T16:30"", ""side"": -1, ""entry"": 50997.5, ""stop"": 51112.6, ""target"": 50851.2, ""units"": -0.05, ""risk_gbp"": 4.8896, ""atr"": 38.611458333332244, ""filled"": true, ""trade_id"": ""1343"", ""price"": 50998.5}"
 2026-12-01T16:51:32Z,SPX500,move_stop,"{""trade"": ""1339"", ""from"": 7416.4, ""to"": 7416.2}"
+2026-12-01T17:16:37Z,US30,move_stop,"{""trade"": ""1343"", ""from"": 51112.6, ""to"": 51001.9}"
