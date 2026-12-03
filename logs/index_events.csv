@@ -593,3 +593,4 @@ timestamp_utc,market,event,details
 2026-12-03T19:51:29Z,SPX500,order_placed,"{""key"": ""SPX500|2026-12-03T19:45"", ""side"": 1, ""entry"": 7391.1, ""stop"": 7372.7, ""target"": 7414.6, ""units"": 0.33, ""risk_gbp"": 4.7483, ""atr"": 6.1875000000003535, ""filled"": true, ""trade_id"": ""1571"", ""price"": 7391.1}"
 2026-12-03T20:06:35Z,SPX500,move_stop,"{""trade"": ""1571"", ""from"": 7372.7, ""to"": 7391.7}"
 2026-12-03T20:11:35Z,SPX500,move_stop,"{""trade"": ""1571"", ""from"": 7391.7, ""to"": 7394.4}"
+2026-12-03T20:16:39Z,SPX500,move_stop,"{""trade"": ""1571"", ""from"": 7394.4, ""to"": 7401.2}"
