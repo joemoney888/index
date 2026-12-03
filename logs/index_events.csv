@@ -590,3 +590,4 @@ timestamp_utc,market,event,details
 2026-12-03T19:21:32Z,NAS100,move_stop,"{""trade"": ""1561"", ""from"": 27454.4, ""to"": 27562.4}"
 2026-12-03T19:26:35Z,NAS100,move_stop,"{""trade"": ""1561"", ""from"": 27562.4, ""to"": 27566.8}"
 2026-12-03T19:31:28Z,NAS100_USD,trade_closed,"{""key"": ""closed|1561"", ""trade"": ""1561"", ""open_price"": ""27570.8"", ""close_price"": ""27566.5"", ""units"": ""0.05"", ""open_time"": ""2026-12-03T19:01:27.624621280Z"", ""close_time"": ""2026-12-03T19:27:47.984757164Z"", ""realized_pl"": ""-0.1673"", ""financing"": ""0.0000"", ""reason"": ""STOP_LOSS_ORDER"", ""fill_price"": ""27566.5"", ""bid"": ""27566.5"", ""ask"": ""27567.8""}"
+2026-12-03T19:51:29Z,SPX500,order_placed,"{""key"": ""SPX500|2026-12-03T19:45"", ""side"": 1, ""entry"": 7391.1, ""stop"": 7372.7, ""target"": 7414.6, ""units"": 0.33, ""risk_gbp"": 4.7483, ""atr"": 6.1875000000003535, ""filled"": true, ""trade_id"": ""1571"", ""price"": 7391.1}"
