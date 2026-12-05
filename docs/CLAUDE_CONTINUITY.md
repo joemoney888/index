@@ -46,3 +46,4 @@ Test 5 (flip logging) skipped unless asked; optional idea 1 (N+1) and a Fed-anno
 [UPDATE 29 Nov: E1 (VIX term-structure) registered, N 941,558, not run, waits for the VIX3M file. See docs/FAMILY_E1_REGISTRATION.md]
 [UPDATE 29 Nov: E1 run once, FAIL (diff -1.32 bp/day, t -0.13), closed; N 941,558. See docs/FAMILY_E1_REGISTRATION.md]
 [UPDATE 29 Nov: Idea 23 base (partial+BE on ORB) registered N 941,559 and run once: PASSES frozen rule (t 2.81, +0.078R) but NOT established (same trades as closed ORB, below luck bar). See docs/IDEA23_BASE_REGISTRATION.md]
+[UPDATE 5 Dec: Blue Couch 5m ORR (opening-range dip-and-reclaim, long only) registered N 941,560 (+1 on the 29 Nov figure; check no other entry since), run once via Actions > orr. See docs/BLUE_COUCH_ORR_REGISTRATION.md]
