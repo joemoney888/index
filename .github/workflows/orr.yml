@@ -1,0 +1,35 @@
+name: orr
+# Opening-range dip-and-reclaim (docs/BLUE_COUCH_ORR_REGISTRATION.md). Run ONCE: downloads the pinned 5-minute NAS100 history from OANDA (not stored), runs famORR/run.py,
+# commits famORR/RESULT.json and RESULT.md. The runner refuses to run again if RESULT.json exists. Research only; no orders.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: orr
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pandas requests pytest
+      - run: python -m pytest -q tests/test_orr.py
+      - run: python research_fetch.py
+        env:
+          MARKET: NAS100
+          OANDA_API_TOKEN_INDEX: ${{ secrets.OANDA_API_TOKEN_INDEX }}
+          OANDA_ACCOUNT_ID_INDEX: ${{ secrets.OANDA_ACCOUNT_ID_INDEX }}
+      - run: python famORR/run.py data/bars5/NAS100.csv.gz famORR
+      - run: |
+          git config user.name "gbpusd-agent"
+          git config user.email "agent@users.noreply.github.com"
+          git add famORR/RESULT.json famORR/RESULT.md
+          if ! git diff --cached --quiet; then
+            git commit -m "orr result (run once)"
+            for i in 1 2 3 4 5; do git pull --rebase && git push && break || sleep $((RANDOM % 10 + 3)); done
+          fi
