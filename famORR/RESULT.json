@@ -1,0 +1,62 @@
+{
+ "spec": "docs/BLUE_COUCH_ORR_REGISTRATION.md",
+ "data_sha256": "f7c617d928558afc2c2ecbc9dabf1d9846e1016301082e36ac11153b8260b45c",
+ "window": [
+  "2021-05-20",
+  "2026-11-17"
+ ],
+ "days_eligible": 1368,
+ "primary": {
+  "n": 995,
+  "mean_r": 0.01813815901428977,
+  "win_pct": 0.3256281407035176,
+  "be_pct": 0.26733668341708544,
+  "loss_pct": 0.40703517587939697,
+  "profit_factor": 1.0536343412513862,
+  "max_dd_r": 28.051358552521407
+ },
+ "nw_t": 0.6573581430540978,
+ "thirds": {
+  "T1": {
+   "n": 333,
+   "mean_r": 0.02945392963646667
+  },
+  "T2": {
+   "n": 338,
+   "mean_r": -0.04086710064976044
+  },
+  "T3": {
+   "n": 324,
+   "mean_r": 0.0680629310799196
+  }
+ },
+ "spread_x2_mean_r": 0.003719342621998505,
+ "null_mean_r": -0.02375539267566718,
+ "null_p975": 0.020624863625450615,
+ "weekday_mean_r": {
+  "0": 0.08419925692449218,
+  "1": 0.03944051745421992,
+  "2": 0.019989013815490998,
+  "3": -0.042156981614284356,
+  "4": -0.005636755350724
+ },
+ "pct_trade_days_ge0": 0.32964824120603015,
+ "informational_fixed_points": {
+  "n": 1010,
+  "mean_r": 0.04763367843812603,
+  "win_pct": 0.3336633663366337,
+  "be_pct": 0.26633663366336635,
+  "loss_pct": 0.4,
+  "profit_factor": 1.1370702834888862,
+  "max_dd_r": 14.010159016216646
+ },
+ "rules": {
+  "a_t_ge_2.8": false,
+  "b_mean_ge_0.05R": false,
+  "c_two_of_three_thirds_positive": true,
+  "d_spread_x2_positive": true,
+  "e_above_null_p975": false,
+  "f_above_null_mean": true
+ },
+ "PASS": false
+}
