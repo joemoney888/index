@@ -11,13 +11,13 @@ M = orr.M
 
 def sim_reason(o, h, l, spread, bars, e, sl, tp, be_trig):
     i0 = bars[e][1]; entry_mid = o[i0]; entry_fill = entry_mid + spread[i0] / 2; risk = entry_fill - sl
-    be_on = False; reason = "end"; px = None; ex = len(bars) - 1
+    be_on = False; reason = "end"; px = None; ex = len(bars) - 1; gap = 0.0
     for p in range(e, len(bars)):
         mn, i = bars[p]
         if mn >= M(15, 55):
             px = o[i]; ex = p; reason = "time"; break
         if l[i] <= sl:
-            px = min(sl, o[i]) if p > e else sl; ex = p; reason = "breakeven stop" if be_on else "stop"; break
+            px = min(sl, o[i]) if p > e else sl; ex = p; reason = "breakeven stop" if be_on else "stop"; gap = (px - sl) / risk; break
         if h[i] >= tp:
             px = tp; ex = p; reason = "target"; break
         if (not be_on) and h[i] >= be_trig:
@@ -25,7 +25,7 @@ def sim_reason(o, h, l, spread, bars, e, sl, tp, be_trig):
     if px is None:
         px = o[bars[-1][1]]
     exit_i = bars[ex][1]
-    return (px - spread[exit_i] / 2 - entry_fill) / risk, reason, risk / entry_fill, (spread[i0] / 2 + spread[exit_i] / 2) / risk
+    return (px - spread[exit_i] / 2 - entry_fill) / risk, reason, risk / entry_fill, (spread[i0] / 2 + spread[exit_i] / 2) / risk, gap
 
 
 def main():
@@ -35,9 +35,9 @@ def main():
     for d, bars in orr.day_table(t, cal):
         tr = orr.day_trade(bars, o, h, l, c, s)
         if tr:
-            r, why, risk_pct, cost_r = sim_reason(o, h, l, s, bars, tr["e"], tr["sl"], tr["tp"], tr["be"])
+            r, why, risk_pct, cost_r, gap_r = sim_reason(o, h, l, s, bars, tr["e"], tr["sl"], tr["tp"], tr["be"])
             assert abs(r - tr["r"]) < 1e-9, "descriptive loop disagrees with the runner"
-            rows.append((why, r, risk_pct, cost_r))
+            rows.append((why, r, risk_pct, cost_r, gap_r))
     n = len(rows); allr = np.array([x[1] for x in rows])
     ref = os.path.join(os.path.dirname(os.path.abspath(__file__)), "RESULT.json")
     note = ""
@@ -56,6 +56,13 @@ def main():
           "Average real risk per trade %.3f%% of price (the stop sits 0.219%% below the range low, entry is higher). Average round-trip spread cost %.3f R."
           % (100 * np.mean([x[2] for x in rows]), np.mean([x[3] for x in rows])),
           "For reference, a full target is +2R only if the entry is at the range low; the average target hit here paid the 'target' row above."]
+    be = [x for x in rows if x[0] == "breakeven stop"]
+    if be:
+        gaps = np.array([x[4] for x in be]); cost = np.array([x[3] for x in be]); bar = np.array([x[1] for x in be])
+        L += ["", "## Break-even stops: where the loss comes from", "",
+              "| trades | average R | spread part (R) | gap-through part (R) | share that gapped through the stop | gap part when it gapped (R) | share with R > -0.02 |", "|---|---|---|---|---|---|---|",
+              "| %d | %+.3f | %+.3f | %+.3f | %.0f%% | %+.3f | %.0f%% |" % (len(be), bar.mean(), -cost.mean(), gaps.mean(), 100 * np.mean(gaps < -1e-9), gaps[gaps < -1e-9].mean() if (gaps < -1e-9).any() else 0.0, 100 * np.mean(bar > -0.02)),
+              "", "If the stop had filled exactly at the entry price (no gap), each of these trades would have lost only its spread part. Total R if gaps were removed: %+.1f vs %+.1f actual." % (float((bar - gaps).sum()), float(bar.sum()))]
     os.makedirs(od, exist_ok=True)
     open(os.path.join(od, "DESCRIBE.md"), "w").write("\n".join(L) + "\n"); print("\n".join(L))
 
