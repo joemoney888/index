@@ -33,5 +33,9 @@ Anything else: CLOSED in writing. A pass is "passed its frozen rule, not establi
 ## Reporting (descriptive)
 Trades, share of days with a signal, win/BE/loss %, average R, profit factor, max drawdown in R, thirds, long vs short split, year-by-year mean R, the 2025-26 replication, and the number of unfilled setups.
 
+## Clarification made before any real-data run (no number changes)
+On the bar where a limit order fills, only the stop is checked and the target cannot be credited (the bar's high may have come before the fill); from the next bar on, stop before target. Found when the runner showed a positive mean on zero-drift synthetic data (an optimistic same-bar target credit); fixed before the real run. The random-entry null enters at a bar open, so it uses the ordinary rule.
+Second clarification (same date, before any real run): signals use the 15-minute bars as written, but order fills and trade management (stop, target, time exit) run on the underlying 5-minute bars, so a 15-minute bar's unknown intrabar order does not decide a trade; the limit order is live from the close of bar i to the end of bar i+4 (never past the 15:45 exit). The null's candidate entry bars are 5-minute bars opening 09:45-15:30. Residual conservatism (target not credited on the 5-minute fill bar) showed as about -0.04R on zero-drift synthetic data before costs; it is frozen as is.
+
 ## Runner
 To be written as `famFVG/run.py` with tests and a workflow `fvg.yml`, smoke-tested on synthetic random-walk data only. This registration freezes the rules; the runner may not change them.
