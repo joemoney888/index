@@ -1,0 +1,65 @@
+{
+ "spec": "docs/ORR_1MIN_REGISTRATION.md",
+ "data_sha256": "3b0d6213b8e77f677daab8fd10d047028caa452aaf873ce84d5e27f6976699a6",
+ "window": [
+  "2023-11-20",
+  "2026-11-17"
+ ],
+ "days_eligible": 743,
+ "trades": 548,
+ "mean_r_1min_management": 0.018790979949449206,
+ "mean_r_5min_management_same_trades": 0.010922093576930554,
+ "nw_t": 0.4802518377874055,
+ "thirds": {
+  "T1": {
+   "n": 187,
+   "mean_r": -0.07553930643369104
+  },
+  "T2": {
+   "n": 184,
+   "mean_r": 0.03266791434784113
+  },
+  "T3": {
+   "n": 177,
+   "mean_r": 0.10402492132991877
+  }
+ },
+ "spread_x2_mean_r": 0.0038519587444807144,
+ "null_mean_r": -0.025209329510193692,
+ "null_p975": 0.04027562426442385,
+ "null_runs": 500,
+ "rules": {
+  "a_t_ge_2.8": false,
+  "b_mean_ge_0.05R": false,
+  "c_two_of_three_thirds_positive": true,
+  "d_spread_x2_positive": true,
+  "e_above_null_p975": false,
+  "f_above_null_mean": true
+ },
+ "PASS": false,
+ "stats_1min": {
+  "n": 548,
+  "mean_r": 0.018790979949449206,
+  "win_pct": 0.2937956204379562,
+  "be_pct": 0.3375912408759124,
+  "loss_pct": 0.3686131386861314,
+  "profit_factor": 1.055352712678098,
+  "max_dd_r": 22.892155666313357
+ },
+ "stats_5min_same_trades": {
+  "n": 548,
+  "mean_r": 0.010922093576930554,
+  "win_pct": 0.3175182481751825,
+  "be_pct": 0.26824817518248173,
+  "loss_pct": 0.4142335766423358,
+  "profit_factor": 1.0305574868407772,
+  "max_dd_r": 23.41471610656037
+ },
+ "weekday_mean_r": {
+  "0": 0.11338577086970895,
+  "1": 0.09321365682568622,
+  "2": -0.06418985411450273,
+  "3": 0.012315125601035192,
+  "4": -0.049521303001115805
+ }
+}
