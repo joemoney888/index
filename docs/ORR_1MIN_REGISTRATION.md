@@ -1,0 +1,20 @@
+# Registration: opening-range dip-and-reclaim with 1-MINUTE trade management ("ORR-1m"), NAS100
+
+Status: REGISTERED, NOT RUN (5 Dec 2026). Written before any result was computed. Research only; nothing here is advice to trade real money.
+Why: the closed 5-minute ORR test (famORR, mean +0.018 R, t 0.66) moved the break-even stop only from the NEXT 5-minute bar. Its descriptive breakdown (famORR/DESCRIBE.md) showed 31% of break-even stops "gapped through" and cost -0.079 R each on average, probably because price falls back through the entry inside the very bar that armed the stop. A live stop moves at once. This test only changes that: the signals are identical, the management runs on 1-minute bars.
+Prior that it passes: about 3-5%. It is the SAME trades as the closed ORR with a smoother exit (the Idea 23 pattern), so a pass could never be "established", and the expected gain from the exit fix alone is about +0.03 R, below the +0.05 R bar plus a t of 2.8.
+N cost: +1 (941,561). Overlap declared: same signals, same market and days as famORR (and as the closed ORB). The result is NOT independent of them.
+
+## Frozen rule
+Data: OANDA NAS100 1-minute MID candles with real closing spread, pinned window 2023-11-19 16:00 UTC to 2026-11-18 16:00 UTC (famORR1m/fetch1.py). Sample days: 2023-11-20 to 2026-11-17, same calendar exclusions as famORR (full holidays and early closes from famA/calendar.json), and a day is skipped if any of its 78 five-minute groups (09:30-15:55 New York) has no 1-minute bar.
+1. 5-minute bars are built from the 1-minute bars, aligned to New York :00/:05/... (open = first minute's open, high/low = extremes, close = last minute's close). Signals use exactly the famORR rules on these 5-minute bars: range = the 09:30 bar; dip = first bar after 09:35 with low below the range low (RL); reclaim = first bar from the dip bar on whose close is above RL; entry bar opens at or before 15:45; skip if the entry open is at or beyond the target or stop.
+2. Entry: LONG at the OPEN of the first 1-minute bar of the entry 5-minute bar (the same instant and price as famORR). Stop RL x (1 - 0.00219), target RL x (1 + 0.00438), break-even trigger RL x (1 + 0.00219).
+3. Management on 1-MINUTE bars: inside a minute the stop is assumed hit before the target; a minute that opens beyond the stop fills at its open (gap-aware); when a minute's HIGH reaches the trigger, the stop moves to the entry mid price from the NEXT minute. Time exit: market at the open of the 15:55 minute.
+4. Costs: the entry minute's half-spread is added to the entry price, the exit minute's half-spread is given up at the exit (same convention as famORR). R = net P&L / (entry fill minus initial stop).
+## Decision rule (frozen)
+Same as famORR: PASS only if ALL hold: (a) one-sided t >= 2.8 with Newey-West 5 lags; (b) mean net R >= +0.05; (c) at least 2 of 3 equal date thirds positive (2023-11-20..2024-11-15, 2024-11-18..2025-11-14, 2025-11-17..2026-11-17); (d) mean still > 0 with spread doubled; (e) mean above the 97.5th percentile of a random-entry null (same days, same stop/target distances as % of entry, entry at the open of a random 5-minute boundary minute between 09:35 and 15:45, same 1-minute management; 500 runs, declared up front to bound run time); (f) mean above the null mean. Anything else: CLOSED in writing. A pass is "passed its frozen rule, not established" and is never promoted without a separate PM ruling.
+Power note (stated before running): about 500 trades, per-trade SD about 1.2 R, so a mean of about 0.15 R is needed for t 2.8. Realistic expectation: closed.
+## Reporting (descriptive)
+On the SAME days and trades: mean R of the 1-minute management vs the 5-minute management (both computed from the same 1-minute data), the difference (this quantifies the "gap-through" artifact), win/break-even/loss shares, profit factor, max drawdown, thirds, weekday means.
+## Files
+famORR1m/fetch1.py (data), famORR1m/run.py (run once, refuses to re-run), tests/test_orr1m.py, .github/workflows/orr1m.yml (Actions > orr1m > Run workflow).

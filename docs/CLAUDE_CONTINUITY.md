@@ -47,3 +47,4 @@ Test 5 (flip logging) skipped unless asked; optional idea 1 (N+1) and a Fed-anno
 [UPDATE 29 Nov: E1 run once, FAIL (diff -1.32 bp/day, t -0.13), closed; N 941,558. See docs/FAMILY_E1_REGISTRATION.md]
 [UPDATE 29 Nov: Idea 23 base (partial+BE on ORB) registered N 941,559 and run once: PASSES frozen rule (t 2.81, +0.078R) but NOT established (same trades as closed ORB, below luck bar). See docs/IDEA23_BASE_REGISTRATION.md]
 [UPDATE 5 Dec: Blue Couch 5m ORR (opening-range dip-and-reclaim, long only) registered N 941,560 (+1 on the 29 Nov figure; check no other entry since), run once via Actions > orr. See docs/BLUE_COUCH_ORR_REGISTRATION.md]
+[UPDATE 5 Dec: famORR (5-min opening-range dip-and-reclaim) run once: CLOSED (mean +0.018 R, t 0.66). ORR-1m (same signals, 1-minute management) registered N 941,561 before its run. See docs/ORR_1MIN_REGISTRATION.md]
