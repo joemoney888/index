@@ -1,0 +1,16 @@
+//@version=5
+indicator("Blue Falcon Green trades 2026-12-07", overlay=true, max_labels_count=200, max_lines_count=200)
+// Paste into the Pine Editor on a NAS100 / SPX500 / US30 chart (any OANDA-style symbol), press Add to chart. Times are UTC.
+f(ms) => ms
+if barstate.islast
+    if str.contains(syminfo.ticker, "US30")
+        label.new(1796654197000, 50853.5, "SHORT 50853.5", xloc=xloc.bar_time, style=label.style_label_down, color=color.black, textcolor=color.white)
+        line.new(1796654197000, 50690.0, 1796655091224, 50690.0, xloc=xloc.bar_time, color=color.green, style=line.style_dashed)
+        line.new(1796654197000, 50982.0, 1796655091000, 50982.0, xloc=xloc.bar_time, color=color.red, style=line.style_dashed)
+        line.new(1796655091000, 50787.4, 1796655091224, 50787.4, xloc=xloc.bar_time, color=color.red, style=line.style_dashed)
+        label.new(1796655091224, 50853.5, "closed", xloc=xloc.bar_time, style=label.style_label_left, color=color.blue, textcolor=color.white)
+    if str.contains(syminfo.ticker, "US30")
+        label.new(1796655394000, 50842.5, "SHORT 50842.5", xloc=xloc.bar_time, style=label.style_label_down, color=color.black, textcolor=color.white)
+        line.new(1796655394000, 50675.5, 1796656160346, 50675.5, xloc=xloc.bar_time, color=color.green, style=line.style_dashed)
+        line.new(1796655394000, 50972.0, 1796656160346, 50972.0, xloc=xloc.bar_time, color=color.red, style=line.style_dashed)
+        label.new(1796656160346, 50842.5, "closed", xloc=xloc.bar_time, style=label.style_label_left, color=color.blue, textcolor=color.white)
