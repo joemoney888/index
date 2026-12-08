@@ -683,3 +683,4 @@ timestamp_utc,market,event,details
 2026-12-08T23:26:32Z,SPX500,move_stop,"{""trade"": ""1743"", ""from"": 7241.0, ""to"": 7239.6}"
 2026-12-08T23:31:26Z,SPX500_USD,trade_closed,"{""key"": ""closed|1743"", ""trade"": ""1743"", ""open_price"": ""7253.2"", ""close_price"": ""7233.3"", ""units"": ""-0.38"", ""open_time"": ""2026-12-08T19:41:31.773672102Z"", ""close_time"": ""2026-12-08T23:30:45.407364564Z"", ""realized_pl"": ""5.7526"", ""financing"": ""0.0809"", ""reason"": ""TAKE_PROFIT_ORDER"", ""fill_price"": ""7233.3"", ""bid"": ""7232.8"", ""ask"": ""7233.3""}"
 2026-12-08T23:36:37Z,NAS100,move_stop,"{""trade"": ""1751"", ""from"": 26619.4, ""to"": 26610.8}"
+2026-12-08T23:41:30Z,NAS100,move_stop,"{""trade"": ""1751"", ""from"": 26610.8, ""to"": 26591.7}"
