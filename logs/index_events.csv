@@ -645,3 +645,4 @@ timestamp_utc,market,event,details
 2026-12-08T17:56:35Z,US30,move_stop,"{""trade"": ""1705"", ""from"": 50604.3, ""to"": 50603.8}"
 2026-12-08T18:06:27Z,US30_USD,trade_closed,"{""key"": ""closed|1705"", ""trade"": ""1705"", ""open_price"": ""50510.0"", ""close_price"": ""50604.0"", ""units"": ""-0.06"", ""open_time"": ""2026-12-08T17:41:30.170929422Z"", ""close_time"": ""2026-12-08T18:02:08.454827636Z"", ""realized_pl"": ""-4.3785"", ""financing"": ""0.0000"", ""reason"": ""STOP_LOSS_ORDER"", ""fill_price"": ""50604.0"", ""bid"": ""50600.0"", ""ask"": ""50604.0""}"
 2026-12-08T18:06:30Z,US30,order_placed,"{""key"": ""US30|2026-12-08T18:00"", ""side"": -1, ""entry"": 50586.0, ""stop"": 50678.6, ""target"": 50468.2, ""units"": -0.06, ""risk_gbp"": 4.7437, ""atr"": 31.073958333333493, ""filled"": true, ""trade_id"": ""1719"", ""price"": 50587.0}"
+2026-12-08T18:11:35Z,NAS100,move_stop,"{""trade"": ""1711"", ""from"": 26790.5, ""to"": 26690.9}"
