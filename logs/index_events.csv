@@ -632,3 +632,4 @@ timestamp_utc,market,event,details
 2026-12-08T16:56:34Z,US30,order_placed,"{""key"": ""US30|2026-12-08T16:50"", ""side"": -1, ""entry"": 50491.0, ""stop"": 50585.7, ""target"": 50370.5, ""units"": -0.06, ""risk_gbp"": 4.845, ""atr"": 31.785069444444364, ""filled"": true, ""trade_id"": ""1679"", ""price"": 50490.0}"
 2026-12-08T17:11:37Z,NAS100,move_stop,"{""trade"": ""1675"", ""from"": 26676.3, ""to"": 26675.8}"
 2026-12-08T17:11:39Z,US30,move_stop,"{""trade"": ""1679"", ""from"": 50585.7, ""to"": 50583.9}"
+2026-12-08T17:21:32Z,NAS100,move_stop,"{""trade"": ""1675"", ""from"": 26675.8, ""to"": 26583.4}"
