@@ -6,9 +6,9 @@ Forward period starts 2026-11-19. Paper replay of the exact tested rule; no orde
 |---|---|---|---|---|---|
 | NAS100 | 52 | -0.041 | -2.1 | 48% | -0.47 |
 | SPX500 | 72 | +0.023 | +1.6 | 46% | 0.34 |
-| US30 | 85 | +0.003 | +0.3 | 51% | 0.07 |
+| US30 | 87 | +0.023 | +2.0 | 52% | 0.44 |
 
-Pooled: 209 trades, -0.001R average, t -0.02. Data to 2026-12-07 23:00 UTC.
+Pooled: 211 trades, +0.007R average, t 0.20. Data to 2026-12-08 23:00 UTC.
 - Verdict: TOO EARLY until about 300 trades per market (about 2 months); then it counts only if the average stays positive with t >= 2.
 
 
