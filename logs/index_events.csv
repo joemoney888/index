@@ -735,3 +735,5 @@ timestamp_utc,market,event,details
 2026-12-09T16:16:31Z,US30_USD,trade_closed,"{""key"": ""closed|1928"", ""trade"": ""1928"", ""open_price"": ""50777.0"", ""close_price"": ""50759.0"", ""units"": ""-0.06"", ""open_time"": ""2026-12-09T15:56:32.754717891Z"", ""close_time"": ""2026-12-09T16:11:28.658556774Z"", ""realized_pl"": ""0.8196"", ""financing"": ""0.0000"", ""reason"": ""STOP_LOSS_ORDER"", ""fill_price"": ""50759.0"", ""bid"": ""50755.0"", ""ask"": ""50759.0""}"
 2026-12-09T16:21:30Z,NAS100,move_stop,"{""trade"": ""1940"", ""from"": 26987.5, ""to"": 26869.3}"
 2026-12-09T16:21:30Z,SPX500,move_stop,"{""trade"": ""1944"", ""from"": 7285.0, ""to"": 7266.4}"
+2026-12-09T16:26:34Z,NAS100,move_stop,"{""trade"": ""1940"", ""from"": 26869.3, ""to"": 26842.6}"
+2026-12-09T16:26:34Z,SPX500,move_stop,"{""trade"": ""1944"", ""from"": 7266.4, ""to"": 7263.4}"
