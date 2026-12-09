@@ -744,3 +744,4 @@ timestamp_utc,market,event,details
 2026-12-09T16:36:42Z,NAS100,order_placed,"{""key"": ""NAS100|2026-12-09T16:30"", ""side"": -1, ""entry"": 26809.3, ""stop"": 26912.3, ""target"": 26678.3, ""units"": -0.05, ""risk_gbp"": 4.5726, ""atr"": 34.572222222223395, ""filled"": true, ""trade_id"": ""1968"", ""price"": 26809.0}"
 2026-12-09T16:51:31Z,NAS100,move_stop,"{""trade"": ""1968"", ""from"": 26912.3, ""to"": 26809.7}"
 2026-12-09T16:56:31Z,NAS100,move_stop,"{""trade"": ""1968"", ""from"": 26809.7, ""to"": 26791.8}"
+2026-12-09T17:01:34Z,NAS100,move_stop,"{""trade"": ""1968"", ""from"": 26791.8, ""to"": 26739.7}"
